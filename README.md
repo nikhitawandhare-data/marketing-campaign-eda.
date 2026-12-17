@@ -93,7 +93,7 @@ Dataset source: https://mavenanalytics.io/data-playground
 
 marketing-campaign-eda/
 │
-├── notebooks/
+├── notebook/
 │   └── Marketing_Campaign_EDA.ipynb
 │
 ├── visualizations/

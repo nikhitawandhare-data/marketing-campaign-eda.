@@ -91,7 +91,7 @@ Dataset source: https://mavenanalytics.io/data-playground
 
 ## Project Structure
 
-```text
+
 marketing-campaign-eda/
 │
 ├── notebooks/
@@ -109,6 +109,7 @@ marketing-campaign-eda/
 │
 ├── README.md
 └── requirements.txt
+
 
 ## Limitations
 

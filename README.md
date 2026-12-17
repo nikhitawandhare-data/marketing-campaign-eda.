@@ -67,8 +67,7 @@ Dataset source: https://mavenanalytics.io/data-playground
 ![Campaign Response Heatmap](visualizations/campaign_response_heatmap.png)
 
 ### 2. Average Product Spending by Income Group
-![Average Product Spending](visualizations/average_product_spending_by_income.png)
-
+![Average Product Spending](visualizations/average_product_spending_by_income%20(1).png)
 ### 3. Campaign Acceptance Rate by Age Group
 ![Campaign Response by Age](visualizations/campaign_response_by_age_group.png)
 
